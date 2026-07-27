@@ -31,9 +31,9 @@ WOT/
 
 El nodo simulado expone tres capacidades principales para interactuar:
 
-* 📖 **Property (`gasLevel`):** Demuestra la lectura de variables. Retorna un nivel de gas simulado en ppm.
-* ⚙️ **Action (`calibrate`):** Demuestra el envío de instrucciones (POST). Recibe un factor numérico que altera la matemática de la simulación.
-* 🚨 **Event (`gasAlert`):** Demuestra el patrón de suscripción asíncrona. Notifica al cliente de forma automática si la simulación cruza el umbral de los 120 ppm.
+* **Property (`gasLevel`):** Demuestra la lectura de variables. Retorna un nivel de gas simulado en ppm.
+* **Action (`calibrate`):** Demuestra el envío de instrucciones (POST). Recibe un factor numérico que altera la matemática de la simulación.
+* **Event (`gasAlert`):** Demuestra el patrón de suscripción asíncrona. Notifica al cliente de forma automática si la simulación cruza el umbral de los 120 ppm.
 
 ## Requisitos
 
